@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Saya</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #4CAF50;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin: 8px 0;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #333;
+      color: white;
+      margin-top: 30px;
+    }
+    a {
+      color: #4CAF50;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Halo, saya Sayangg 👋</h1>
+    <p>Mahasiswa S1 Teknik Informatika</p>
+  </header>
+
+  <section>
+    <h2>Tentang Saya</h2>
+    <p>Saya seorang mahasiswa yang tertarik pada dunia IT, khususnya dalam pemrograman, web development, dan teknologi baru. Saya suka belajar hal baru dan membuat proyek sederhana untuk menambah pengalaman.</p>
+  </section>
+
+  <section>
+    <h2>Keterampilan</h2>
+    <ul>
+      <li>HTML, CSS, JavaScript (Dasar)</li>
+      <li>Python (Dasar)</li>
+      <li>Git & GitHub</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Proyek</h2>
+    <ul>
+      <li><a href="#">Website portofolio sederhana</a></li>
+      <li><a href="#">Aplikasi pencatat pengeluaran (coming soon)</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Kontak</h2>
+    <p>Email: <a href="mailto:sayangg@example.com">sayangg@example.com</a></p>
+    <p>GitHub: <a href="https://github.com/username" target="_blank">github.com/username</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Sayangg - Portofolio Sederhana</p>
+  </footer>
+</body>
+</html>
